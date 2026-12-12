@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="0.55" stop-color="#16206b"/><stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity="0.35"/></filter>
+  </defs>
+  <rect width="1280" height="340" rx="22" fill="url(#bg)"/>
+  <circle cx="1130" cy="40" r="170" fill="#22d3ee" opacity="0.08"/>
+  <circle cx="90" cy="320" r="130" fill="#818cf8" opacity="0.10"/>
+
+  <text x="72" y="130" font-size="60" font-weight="800" fill="#fff">Prompt<tspan fill="url(#accent)">To</tspan>Invoice</text>
+  <text x="74" y="176" font-size="24" fill="#c7d2fe">Type a sentence. Get a professional invoice.</text>
+  <text x="74" y="212" font-size="17" fill="#94a3b8">AI invoice generator · Next.js · Express · MongoDB · Gemini</text>
+
+  <g transform="translate(74,244)" font-size="15" font-weight="600">
+    <rect width="104" height="34" rx="17" fill="#ffffff" fill-opacity="0.12"/><text x="52" y="22" text-anchor="middle" fill="#e0e7ff">AI Prompt</text>
+    <text x="118" y="23" fill="#22d3ee" font-size="18">→</text>
+    <rect x="144" width="104" height="34" rx="17" fill="#ffffff" fill-opacity="0.12"/><text x="196" y="22" text-anchor="middle" fill="#e0e7ff">Edit</text>
+    <text x="262" y="23" fill="#22d3ee" font-size="18">→</text>
+    <rect x="288" width="104" height="34" rx="17" fill="#ffffff" fill-opacity="0.12"/><text x="340" y="22" text-anchor="middle" fill="#e0e7ff">PDF</text>
+  </g>
+
+  <g transform="translate(800,38)" filter="url(#shadow)">
+    <rect width="400" height="264" rx="16" fill="#ffffff"/>
+    <rect width="400" height="56" rx="16" fill="url(#accent)"/>
+    <rect y="40" width="400" height="16" fill="url(#accent)"/>
+    <text x="24" y="36" font-size="20" font-weight="700" fill="#fff">INVOICE</text>
+    <text x="376" y="36" font-size="15" text-anchor="end" fill="#fff" opacity="0.9">#INV-4821</text>
+    <text x="24" y="92" font-size="13" fill="#64748b">Billed to</text>
+    <text x="24" y="112" font-size="16" font-weight="600" fill="#0f172a">Acme Studio</text>
+    <text x="376" y="92" font-size="13" text-anchor="end" fill="#64748b">Due</text>
+    <text x="376" y="112" font-size="16" font-weight="600" text-anchor="end" fill="#0f172a">30 days</text>
+    <line x1="24" y1="130" x2="376" y2="130" stroke="#e2e8f0"/>
+    <text x="24" y="156" font-size="14" fill="#334155">Logo design</text><text x="376" y="156" font-size="14" text-anchor="end" fill="#334155">$450.00</text>
+    <text x="24" y="182" font-size="14" fill="#334155">Landing page (2 days)</text><text x="376" y="182" font-size="14" text-anchor="end" fill="#334155">$1,200.00</text>
+    <line x1="24" y1="200" x2="376" y2="200" stroke="#e2e8f0"/>
+    <text x="24" y="232" font-size="16" font-weight="700" fill="#0f172a">Total</text>
+    <text x="376" y="232" font-size="22" font-weight="800" text-anchor="end" fill="#4f46e5">$1,650.00</text>
+  </g>
+</svg>
