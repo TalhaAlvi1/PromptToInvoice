@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="PromptToInvoice" width="100%"/>
+<img width="1917" height="986" alt="Screenshot 2026-12-06 093113" src="https://github.com/user-attachments/assets/bb28d06f-2a90-4bf4-8064-a67123f936d6" />
+
 
 <br/>
 
